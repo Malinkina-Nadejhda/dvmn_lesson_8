@@ -30,7 +30,7 @@ def get_cafes_with_dictance():
     person_place = input("Где вы находитесь? ")
     person_coord = fetch_coordinates(apikey, person_place)
 
-    with open(r"D:\Pyton project\Coffe_map_lsn8\coffee.json", "r", encoding="CP1251") as coffee_shop_data:
+    with open("coffee.json", "r", encoding="CP1251") as coffee_shop_data:
         coffee_shop_data_contents = json.load(coffee_shop_data)
         coffee_data_coord = []
 
@@ -85,6 +85,7 @@ def main():
 
 if __name__ == '__main__':
     main()
+
 
 
 
